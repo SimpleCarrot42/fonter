@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+
+# The brief and sketches are source material, not part of the app.
+[[redirects]]
+  from = "/references/*"
+  to = "/index.html"
+  status = 404
+  force = true

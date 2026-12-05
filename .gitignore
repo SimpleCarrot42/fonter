@@ -1,0 +1,4 @@
+.netlify/
+references/
+.$*
+.DS_Store
