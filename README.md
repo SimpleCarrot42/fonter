@@ -2,9 +2,8 @@
 
 Photograph a typeface and find the closest open fonts. A static, client-side web app — OCR, perspective correction, and shape matching all run in the browser; no build step, no account, no server processing.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-[![Live demo](https://img.shields.io/badge/live%20demo-fonter--14lm.netlify.app-F97316?style=flat-square&logo=netlify&logoColor=white)](https://fonter-14lm.netlify.app/)
-![No build step](https://img.shields.io/badge/no%20build%20step-6B7280?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-202020?style=flat-square&logo=javascript&logoColor=white)
+[![Live demo](https://img.shields.io/badge/live%20demo-fonter--14lm.netlify.app-202020?style=flat-square&logo=netlify&logoColor=white)](https://fonter-14lm.netlify.app/)
 
 > **Limited functionality.** This is a shape-matching prototype, not a font
 > database. It compares a curated library of 377 Google Fonts plus installed
