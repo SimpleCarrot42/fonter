@@ -1,4 +1,15 @@
-# fonter
+<div align="center">
+
+# 🖼️ fonter
+
+**Photograph a typeface and find the closest open fonts — entirely in your browser.**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Client-side](https://img.shields.io/badge/100%25%20client--side-2EA043?style=for-the-badge&logo=javascript&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-fonter--14lm.netlify.app-FF6B35?style=for-the-badge&logo=netlify&logoColor=white)](https://fonter-14lm.netlify.app/)
+![No build step](https://img.shields.io/badge/No%20build%20step-4C566A?style=for-the-badge)
+
+</div>
 
 > **Limited functionality.** This is a shape-matching prototype, not a font
 > database. It compares a curated library of 377 Google Fonts plus installed
