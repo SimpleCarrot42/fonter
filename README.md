@@ -1,24 +1,16 @@
-<div align="center">
+# fonter
 
-# 🖼️ fonter
+Photograph a typeface and find the closest open fonts. A static, client-side web app — OCR, perspective correction, and shape matching all run in the browser; no build step, no account, no server processing.
 
-**Photograph a typeface and find the closest open fonts — entirely in your browser.**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Client-side](https://img.shields.io/badge/100%25%20client--side-2EA043?style=for-the-badge&logo=javascript&logoColor=white)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-fonter--14lm.netlify.app-FF6B35?style=for-the-badge&logo=netlify&logoColor=white)](https://fonter-14lm.netlify.app/)
-![No build step](https://img.shields.io/badge/No%20build%20step-4C566A?style=for-the-badge)
-
-</div>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+[![Live demo](https://img.shields.io/badge/live%20demo-fonter--14lm.netlify.app-F97316?style=flat-square&logo=netlify&logoColor=white)](https://fonter-14lm.netlify.app/)
+![No build step](https://img.shields.io/badge/no%20build%20step-6B7280?style=flat-square)
 
 > **Limited functionality.** This is a shape-matching prototype, not a font
 > database. It compares a curated library of 377 Google Fonts plus installed
 > system fonts, works best on one clear line of Latin text, and reports relative
 > similarity scores rather than a confirmed identification. Decorative faces,
 > very small or blurry text, and non-Latin scripts often fail.
-
-Photograph a typeface and fonter finds the closest open fonts. It is a static,
-client-side web app: no build step, no account, and no server processing.
 
 ## How it works
 
